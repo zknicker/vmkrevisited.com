@@ -1,0 +1,5 @@
+detail=<b>Quest Cards</b>
+Select one of the Series Tabs across the top; then select a card from the columns below.
+The information for the card will be displayed below the Series Tabs, and a visual of the card will be on the left side. 
+Flip the card to the back or front by clicking the card.
+Use the magnifying glass in the top-left corner to zoom in, or out on the card.

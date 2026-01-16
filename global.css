@@ -1,0 +1,112 @@
+/* ***** NAVBAR ***** */
+
+.navbar {
+	position: absolute;
+	top: 30px;
+	left: 31px;
+	width: 938px;
+}
+
+.navbar a {
+	display: block;
+	float: left;
+}
+
+a.home:link, a.home:visited, a.home:active {
+	background: transparent url('http://www.vmkrevisited.com/images/navbar/home.png') no-repeat top center;
+	margin-top: 12px;
+	height: 88px;
+	width: 167px;
+}
+
+a.home:hover {
+	background: transparent url('http://www.vmkrevisited.com/images/navbar/home.png') no-repeat 0px -88px;
+}
+
+
+.forums {
+	background: transparent url('http://www.vmkrevisited.com/images/navbar/forums.png') no-repeat top center;
+	margin-top: 12px;
+	height: 88px;
+	width: 166px;
+}
+
+a.forums:hover {
+	background: transparent url('http://www.vmkrevisited.com/images/navbar/forums.png') no-repeat 0px -88px;
+}
+
+.logo {
+	background: transparent url('http://www.vmkrevisited.com/images/navbar/logo.png') no-repeat top center;
+	height: 114px;
+	width: 262px;
+}
+
+a.logo:hover {
+	background: transparent url('http://www.vmkrevisited.com/images/navbar/logo.png') no-repeat 0px -114px;
+}
+
+.media {
+	background: transparent url('http://www.vmkrevisited.com/images/navbar/media.png') no-repeat top center;
+	margin-top: 12px;
+	height: 88px;
+	width: 166px;
+}
+
+a.media:hover {
+	background: transparent url('http://www.vmkrevisited.com/images/navbar/media.png') no-repeat 0px -88px;
+}
+
+.faq {
+	background: transparent url('http://www.vmkrevisited.com/images/navbar/faq.png') no-repeat top center;
+	margin-top: 12px;
+	height: 88px;
+	width: 167px;
+}
+
+a.faq:hover {
+	background: transparent url('http://www.vmkrevisited.com/images/navbar/faq.png') no-repeat 0px -88px;
+}
+
+/* ***** FOOTER ***** */
+
+.footer {
+	position: relative;
+	background: transparent url('http://www.vmkrevisited.com/images/backgrounds/footer-divider.png') no-repeat top center;
+	height: 150px;
+	width: 1000px;
+	margin: 0 auto;
+	text-align: center;
+}
+
+.disneymmo_green {
+	position: absolute;
+	background: transparent url('http://www.vmkrevisited.com/images/disneymmo-green.png') no-repeat top center;
+	height: 65px;
+	width: 249px;
+	top: 40px;
+	left: 58px;
+}
+
+.copyright {
+	position: absolute;
+	top: 51px;
+	right: 58px;
+	text-align: left;
+	font-family: Arial;
+	font-weight: bold;
+	font-size: 10px;
+	color: #8c9287;
+}
+
+.copyright a {
+	color: #8c9287;
+	text-decoration: none;
+}
+
+.copyright a:hover {
+	text-decoration: underline;
+}
+
+.copyright div {
+	color: #5f655b;
+}

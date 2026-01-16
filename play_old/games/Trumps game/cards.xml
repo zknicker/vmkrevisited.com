@@ -1,0 +1,359 @@
+<cards>
+	<card>
+		<id>1</id>
+		<min>0</min>
+		<suit>Forgotten Attractions</suit>
+		<name>9 Eyes Table</name>
+		<values>4,8,9,4</values>
+		<rarity>2</rarity>
+	</card>
+	<card>
+		<id>2</id>
+		<min>2250</min>
+		<award>9</award>
+		<suit>Forgotten Attractions</suit>
+		<name>Figment Hat & Shirt</name>
+		<values>5,6,8,3</values>
+		<rarity>3</rarity>
+	</card>
+	<card>
+		<id>3</id>
+		<min>1250</min>
+		<award>5</award>
+		<suit>Forgotten Attractions</suit>
+		<name>Mr. Toad's Car Spell</name>
+		<values>7,4,9,5</values>
+		<rarity>4</rarity>
+	</card>
+	<card>
+		<id>4</id>
+		<min>0</min>
+		<suit>Forgotten Attractions</suit>
+		<name>Nautilus Poster</name>
+		<values>8,3,6,6</values>
+		<rarity>2</rarity>
+	</card>
+	<card>
+		<id>5</id>
+		<min>0</min>
+		<suit>Forgotten Attractions</suit>
+		<name>Pins</name>
+		<values>3,6,8,7</values>
+		<rarity>2</rarity>
+	</card>
+	<card>
+		<id>6</id>
+		<min>0</min>
+		<suit>Forgotten Attractions</suit>
+		<name>Skyway Couch</name>
+		<values>6,3,8,7</values>
+		<rarity>2</rarity>
+	</card>
+	<card>
+		<id>7</id>
+		<min>1750</min>
+		<award>7</award>
+		<suit>Monsters Inc.</suit>
+		<name>Mike's Car Spell</name>
+		<values>5,7,9,5</values>
+		<rarity>4</rarity>
+	</card>
+	<card>
+		<id>8</id>
+		<min>0</min>
+		<suit>Monsters Inc.</suit>
+		<name>Table and Lamp</name>
+		<values>8,7,5,3</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>9</id>
+		<min>0</min>
+		<suit>Monsters Inc.</suit>
+		<name>Laugh Floor Sign</name>
+		<values>8,6,6,5</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>10</id>
+		<min>0</min>
+		<suit>Monsters Inc.</suit>
+		<name>Laugh Floor Chair</name>
+		<values>8,7,6,4</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>11</id>
+		<min>0</min>
+		<suit>Monsters Inc.</suit>
+		<name>Laugh Floor</name>
+		<values>9,4,6,4</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>12</id>
+		<min>250</min>
+		<award>1</award>
+		<suit>Monsters Inc.</suit>
+		<name>Mike Hat & Shirt</name>
+		<values>7,5,5,6</values>
+		<rarity>3</rarity>
+	</card>
+	<card>
+		<id>13</id>
+		<min>0</min>
+		<suit>Mission Space</suit>
+		<name>Mars Carpet</name>
+		<values>7,8,5,5</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>14</id>
+		<min>500</min>
+		<award>2</award>
+		<suit>Mission Space</suit>
+		<name>X2 Spaceship</name>
+		<values>5,5,9,4</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>15</id>
+		<min>0</min>
+		<suit>Mission Space</suit>
+		<name>Ride Chair</name>
+		<values>8,7,4,5</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>16</id>
+		<min>2500</min>
+		<award>10</award>
+		<suit>Mission Space</suit>
+		<name>Retro Space Outfit</name>
+		<values>4,9,5,6</values>
+		<rarity>3</rarity>
+	</card>
+	<card>
+		<id>17</id>
+		<min>0</min>
+		<suit>Mission Space</suit>
+		<name>Planet Poster</name>
+		<values>6,9,5,4</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>18</id>
+		<min>0</min>
+		<suit>Mission Space</suit>
+		<name>Mars Rover Chair</name>
+		<values>7,7,5,6</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>19</id>
+		<min>0</min>
+		<suit>Finding Nemo</suit>
+		<name>Blue Pebble Carpet</name>
+		<values>8,4,5,6</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>20</id>
+		<min>1000</min>
+		<award>4</award>
+		<suit>Finding Nemo</suit>
+		<name>Turn into a Shark</name>
+		<values>8,8,10,9</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>21</id>
+		<min>0</min>
+		<suit>Finding Nemo</suit>
+		<name>Reef Chair and Helmet</name>
+		<values>7,5,3,7</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>22</id>
+		<min>0</min>
+		<suit>Finding Nemo</suit>
+		<name>Kelp Poster</name>
+		<values>7,5,6,4</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>23</id>
+		<min>3250</min>
+		<award>13</award>
+		<suit>Finding Nemo</suit>
+		<name>Nemo Hat & Shirt</name>
+		<values>5,7,6,7</values>
+		<rarity>3</rarity>
+	</card>
+	<card>
+		<id>24</id>
+		<min>0</min>
+		<suit>Finding Nemo</suit>
+		<name>Clam Chair</name>
+		<values>8,5,4,6</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>25</id>
+		<min>1500</min>
+		<award>6</award>
+		<suit>Stitch!</suit>
+		<name>Hat</name>
+		<values>5,6,8,3</values>
+		<rarity>3</rarity>
+	</card>
+	<card>
+		<id>26</id>
+		<min>0</min>
+		<suit>Stitch!</suit>
+		<name>Trees & Hammock</name>
+		<values>6,3,8,7</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>27</id>
+		<min>0</min>
+		<suit>Stitch!</suit>
+		<name>Surfboard Table</name>
+		<values>4,8,9,4</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>28</id>
+		<min>0</min>
+		<suit>Stitch!</suit>
+		<name>Wanted Poster</name>
+		<values>3,6,8,7</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>29</id>
+		<min>3000</min>
+		<award>12</award>
+		<suit>Stitch!</suit>
+		<name>Space Vehicle</name>
+		<values>7,4,9,5</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>30</id>
+		<min>0</min>
+		<suit>Stitch!</suit>
+		<name>Record Player Chair</name>
+		<values>8,3,6,6</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>31</id>
+		<min>0</min>
+		<suit>Test Track</suit>
+		<name>Barriers & Barrels</name>
+		<values>9,6,5,4</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>32</id>
+		<min>0</min>
+		<suit>Test Track</suit>
+		<name>Hat</name>
+		<values>5,10,6,7</values>
+		<rarity>3</rarity>
+	</card>
+	<card>
+		<id>33</id>
+		<min>0</min>
+		<suit>Test Track</suit>
+		<name>Road Carpet</name>
+		<values>9,6,5,4</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>34</id>
+		<min>0</min>
+		<suit>Test Track</suit>
+		<name>Start and Finish Line</name>
+		<values>5,5,7,5</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>35</id>
+		<min>2750</min>
+		<award>11</award>
+		<suit>Test Track</suit>
+		<name>Test Vehicle</name>
+		<values>5,8,9,7</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>36</id>
+		<min>0</min>
+		<suit>Test Track</suit>
+		<name>Wall of Signs</name>
+		<values>7,8,4,4</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>37</id>
+		<min>0</min>
+		<suit>Hollywood Tower Hotel</suit>
+		<name>Attraction Poster</name>
+		<values>4,7,6,8</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>38</id>
+		<min>750</min>
+		<award>3</award>
+		<suit>Hollywood Tower Hotel</suit>
+		<name>Bellhop Outfits</name>
+		<values>6,7,5,6</values>
+		<rarity>3</rarity>
+	</card>
+	<card>
+		<id>39</id>
+		<min>0</min>
+		<suit>Hollywood Tower Hotel</suit>
+		<name>Elevator Teleporter</name>
+		<values>6,4,7,8</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>40</id>
+		<min>2000</min>
+		<award>8</award>
+		<suit>Hollywood Tower Hotel</suit>
+		<name>Lightning Spell</name>
+		<values>6,7,10,9</values>
+		<rarity>4</rarity>
+	</card>
+	<card>
+		<id>41</id>
+		<min>0</min>
+		<suit>Hollywood Tower Hotel</suit>
+		<name>Luggage Cart</name>
+		<values>6,6,6,6</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>42</id>
+		<min>0</min>
+		<suit>Hollywood Tower Hotel</suit>
+		<name>Starry Carpet</name>
+		<values>6,5,9,5</values>
+		<rarity>1</rarity>
+	</card>
+	<card>
+		<id>43</id>
+		<min>3500</min>
+		<award>14</award>
+		<name>Yavn</name>
+		<values>9,9,9,9</values>
+		<rarity>5</rarity>
+	</card>
+</cards>

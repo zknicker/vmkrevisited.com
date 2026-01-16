@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  AvatarLabs - AvarLabs - siteData.xml
+  
+  @client: Warner Bros Int 
+  @product:	Prince Caspian Game
+  @document: Flash config/datafile
+  
+  @date-created: 2/21/2008
+  @date-modified: 2/21/2008
+  -->
+
+<site>
+		<!-- SETTINGS -->
+		<assets id="SETTINGS">
+			
+			<!-- SITE_BASE_URL
+				 The url where you are going to host all of the child assets.
+				 You need to be sure that your syntax is correct, it should look
+				 like this: http://domain.com/path/to/minisite/
+	  			 -->
+				 <url id="SITE_BASE_URL" value=""/>
+				 
+			<!-- LEGAL_IMAGE
+				 The relative path to the billing block, you do not need to change this.
+				 note: flash will use this as SITE_BASE_URL + GAME_TITLE_PNG
+	  			 -->
+				
+			
+			<!-- TALENT_NAMES
+				 The relative path to the billing block, you do not need to change this.
+				 note: flash will use this as SITE_BASE_URL + TALENT_NAMES_PNG
+	  			 -->
+				 <png id="TITLE" value="files/images/title.png"/>
+				 <png id="OVERLAY_TITLE" value="files/images/TT.png"/>
+				
+			 
+			 <!-- LINK URLS_
+				   -->
+				  <url id="OFFICIAL_SITE" value="http://disney.go.com/disneypictures/narnia/"/>
+				   
+
+	</assets>
+
+	<!-- STRINGS -->
+	<strings id="STRINGS">
+		
+			<!-- OverlayText -->
+			<string id="RELEASE_DATE"><![CDATA[<font size="16">MAY 16</font>]]></string>
+			<string id="VISIT_SITE"><![CDATA[<font size="13">VISIT OFFICIAL SITE</font>]]></string>
+			
+			<!-- splash -->
+			<string id="START_GAME"><![CDATA[<font size="12">START GAME</font>]]></string>
+			<string id="HOW_TO_PLAY"><![CDATA[<font size="12">HOW TO PLAY</font>]]></string>
+			<string id="NEXT"><![CDATA[<font size="12">NEXT</font>]]></string>
+			<string id="BACK"><![CDATA[<font size="12">BACK</font>]]></string>
+			<string id="PLAY"><![CDATA[<font size="12">PLAY</font>]]></string>
+			
+			<string id="INSTRUCTIONS_01"><![CDATA[<font size="12">The siege is under way! Move your Gryphon up, down, left, and right using your arrow keys.  Use the spacebar to drop rocks on the enemy Telmarine soldiers.</font>]]></string>
+			<string id="INSTRUCTIONS_02"><![CDATA[<font size="12">Your Gryphon can carry up to 10 rocks at a time. Collect more rocks and time extenders by grabbing them from the tops of the towers. Make multiple hits in a row to increase your score.</font>]]></string>
+			
+			<!-- WIN / LOSE -->
+			<string id="PLAY_AGAIN"><![CDATA[<font size="12">PLAY AGAIN</font>]]></string>
+			<string id="VIEW_HIGHSCORES"><![CDATA[<font size="12">VIEW HIGH SCORES</font>]]></string>
+			<string id="HIGH_SCORES"><![CDATA[<font size="12">HIGH SCORES</font>]]></string>
+			<string id="SUBMIT_SCORE"><![CDATA[<font size="12">SUBMIT SCORE</font>]]></string>
+			<string id="ENTER_YOUR_NAME">Enter your name</string>
+			
+			<string id="WIN_HEADER"><![CDATA[<font size="12">Congratulations! You have stopped the Telmarines.</font>]]></string>
+			<string id="LOSE_HEADER"><![CDATA[<font size="12">The Telmarines are advancing. Try again!</font>]]></string>
+			
+			<string id="YOUR_SCORE"><![CDATA[<font size="12">your score was:</font>]]></string>
+			
+	</strings>
+	
+
+</site>

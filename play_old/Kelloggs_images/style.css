@@ -1,0 +1,219 @@
+BODY {
+	FONT-SIZE: 10px; COLOR: #000000; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+TD {
+	FONT-SIZE: 10px; COLOR: #000000; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.plist {
+	MARGIN-TOP: 2px; PADDING-LEFT: 1em; MARGIN-LEFT: 0px
+}
+.plist LI {
+	COLOR: #cc3333; LINE-HEIGHT: 12px
+}
+.SmallTitle {
+	FONT-WEIGHT: bold; FONT-SIZE: 10px; COLOR: #cc3333; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+A.SmallTitle:hover {
+	COLOR: #333333; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+.ProductTitle {
+	FONT-WEIGHT: bold; FONT-SIZE: 14px; COLOR: #cc3333; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.footer {
+	FONT-SIZE: 10px; COLOR: #666666; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.topButtons {
+	FONT-SIZE: 9px; COLOR: #ffffff; FONT-FAMILY: verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+A.topButtons:hover {
+	FONT-SIZE: 9px; COLOR: #d1c4ab; FONT-FAMILY: verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+.CareerNav {
+	FONT-SIZE: 10px; COLOR: #000000; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+A.CareerNav {
+	TEXT-DECORATION: none
+}
+A.CareerNav:hover {
+	COLOR: #ff3333
+}
+.BodyCopy {
+	FONT-SIZE: 10px; COLOR: #000000; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.BodyCopyWhite {
+	FONT-SIZE: 12px; COLOR: #ffffff; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+A.BodyCopy:hover {
+	FONT-SIZE: 10px; COLOR: #666633; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+.FeatureLink {
+	FONT-SIZE: 10px; COLOR: #000000; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+A.FeatureLink:hover {
+	FONT-SIZE: 10px; COLOR: #cc3333; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+.Title {
+	FONT-WEIGHT: bold; FONT-SIZE: 11px; COLOR: #cc3333; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+A.Title {
+	TEXT-DECORATION: none
+}
+A.Title:hover {
+	COLOR: #ff7575
+}
+.subTitle {
+	FONT-WEIGHT: bold; FONT-SIZE: 11px; COLOR: #cc3333; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif; TEXT-DECORATION: none
+}
+A.subTitle:hover {
+	COLOR: #333333
+}
+.subTitleYellow {
+	FONT-WEIGHT: bold; FONT-SIZE: 12px; COLOR: #ffff33; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.sideLinks {
+	FONT-SIZE: 10px; COLOR: #cc3333; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.searchBox {
+	BORDER-RIGHT: #ce3031 1px solid; BORDER-TOP: #ce3031 1px solid; PADDING-BOTTOM: 10px; BORDER-LEFT: #ce3031 1px solid; PADDING-TOP: 5px; BORDER-BOTTOM: #ce3031 1px solid; BACKGROUND-COLOR: #fffbf7
+}
+INPUT {
+	FONT-SIZE: 10px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+SELECT {
+	FONT-SIZE: 10px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.searchText {
+	FONT-SIZE: 10px; WIDTH: 150px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.searchButton {
+	FONT-SIZE: 10px; WIDTH: 50px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.searchDrop {
+	FONT-SIZE: 10px; WIDTH: 203px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.searchDrop {
+	FONT-SIZE: 10px; WIDTH: 203px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.adminform {
+	BORDER-RIGHT: #784547 1px solid; BORDER-TOP: #784547 1px solid; BORDER-LEFT: #784547 1px solid; BORDER-BOTTOM: #784547 1px solid; BACKGROUND-COLOR: #e9e5e5
+}
+.recipesearch {
+	FONT-SIZE: 10px; WIDTH: 150px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.recipeinputlong {
+	FONT-SIZE: 10px; WIDTH: 200px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.recipeinputshort {
+	FONT-SIZE: 10px; WIDTH: 95px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.recipelogin {
+	FONT-SIZE: 10px; WIDTH: 140px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.recipedrop {
+	FONT-SIZE: 9px; WIDTH: 203px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.recipedrop2 {
+	FONT-SIZE: 9px; WIDTH: 170px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.recipedrop3 SELECT {
+	FONT-SIZE: 9px; WIDTH: 150px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.gobutton {
+	FONT-SIZE: 10px; WIDTH: 30px; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.frecipe {
+	FONT-WEIGHT: bold; FONT-SIZE: 12px; COLOR: #70300b; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.recipeline {
+	BORDER-RIGHT: 0px; BORDER-TOP: 0px; BORDER-LEFT: 0px; COLOR: #cc3333; BORDER-BOTTOM: 0px; HEIGHT: 1px; BACKGROUND-COLOR: #ce3031
+}
+.whiteborder {
+	BORDER-RIGHT: #ffffff 1px solid; BORDER-TOP: #ffffff 1px solid; BORDER-LEFT: #ffffff 1px solid; BORDER-BOTTOM: #ffffff 1px solid
+}
+.redborder {
+	BORDER-RIGHT: #cc3333 1px solid; BORDER-TOP: #cc3333 1px solid; BORDER-LEFT: #cc3333 1px solid; BORDER-BOTTOM: #cc3333 1px solid
+}
+.orangeborder {
+	BORDER-RIGHT: #ff9933 1px solid; BORDER-TOP: #ff9933 1px solid; BORDER-LEFT: #ff9933 1px solid; BORDER-BOTTOM: #ff9933 1px solid
+}
+.orangebordersub {
+	BORDER-RIGHT: #ff9933 1px solid; BORDER-TOP: #ff9933 0px solid; BORDER-LEFT: #ff9933 1px solid; BORDER-BOTTOM: #ff9933 1px solid
+}
+.blueborder {
+	BORDER-RIGHT: #3399ff 1px solid; BORDER-TOP: #3399ff 1px solid; BORDER-LEFT: #3399ff 1px solid; BORDER-BOTTOM: #3399ff 1px solid
+}
+.bluebordersub {
+	BORDER-RIGHT: #3399ff 1px solid; BORDER-TOP: #3399ff 0px solid; BORDER-LEFT: #3399ff 1px solid; BORDER-BOTTOM: #3399ff 1px solid
+}
+.greenborder {
+	BORDER-RIGHT: #33cc33 1px solid; BORDER-TOP: #33cc33 1px solid; BORDER-LEFT: #33cc33 1px solid; BORDER-BOTTOM: #33cc33 1px solid
+}
+.redtext {
+	FONT-WEIGHT: bold; COLOR: #cc3333
+}
+.orangetext {
+	FONT-WEIGHT: bold; COLOR: #ff9933
+}
+.bluetext {
+	FONT-WEIGHT: bold; COLOR: #3399ff
+}
+.greentext {
+	FONT-WEIGHT: bold; COLOR: #33cc33
+}
+.redlink {
+	COLOR: #cc3333
+}
+A.redlink:hover {
+	COLOR: #666633; TEXT-DECORATION: none
+}
+.orangelink {
+	COLOR: #ff9933
+}
+A.orangelink:hover {
+	COLOR: #666633; TEXT-DECORATION: none
+}
+.bluelink {
+	COLOR: #3399ff
+}
+A.bluelink:hover {
+	COLOR: #666633; TEXT-DECORATION: none
+}
+.greenlink {
+	COLOR: #33cc33
+}
+A.greenlink:hover {
+	COLOR: #666633; TEXT-DECORATION: none
+}
+TR.evenrow {
+	BORDER-RIGHT: 0px; BORDER-TOP: 0px; PADDING-BOTTOM: 7px; BORDER-LEFT: 0px; PADDING-TOP: 7px; BORDER-BOTTOM: 0px; BACKGROUND-COLOR: #ffffff
+}
+TR.oddrow {
+	BORDER-RIGHT: 0px; BORDER-TOP: 0px; PADDING-BOTTOM: 7px; BORDER-LEFT: 0px; PADDING-TOP: 7px; BORDER-BOTTOM: 0px; BACKGROUND-COLOR: #ffcc99
+}
+TR.evenrow TD.coloredbox {
+	BORDER-RIGHT: #ff9933 0px solid; BORDER-TOP: #ff9933 0px solid; BORDER-LEFT: #ff9933 1px solid; BORDER-BOTTOM: #ff9933 0px solid; BACKGROUND-COLOR: #ffffff
+}
+TR.oddrow TD.coloredbox {
+	BORDER-RIGHT: #ffffff 0px solid; BORDER-TOP: #ffffff 0px solid; BORDER-LEFT: #ffffff 1px solid; BORDER-BOTTOM: #ffffff 0px solid; BACKGROUND-COLOR: #ffcc99
+}
+TR.evenrowb {
+	BORDER-RIGHT: 0px; BORDER-TOP: 0px; PADDING-BOTTOM: 5px; BORDER-LEFT: 0px; LINE-HEIGHT: 20px; PADDING-TOP: 3px; BORDER-BOTTOM: 0px; BACKGROUND-COLOR: #ffffff
+}
+TR.oddrowb {
+	BORDER-RIGHT: 0px; BORDER-TOP: 0px; PADDING-BOTTOM: 5px; BORDER-LEFT: 0px; LINE-HEIGHT: 20px; PADDING-TOP: 3px; BORDER-BOTTOM: 0px; BACKGROUND-COLOR: #99ccff
+}
+TR.evenrowb TD.coloredbox {
+	BORDER-RIGHT: #3399ff 0px solid; BORDER-TOP: #3399ff 0px solid; BORDER-LEFT: #3399ff 1px solid; BORDER-BOTTOM: #3399ff 0px solid; BACKGROUND-COLOR: #ffffff
+}
+TR.oddrowb TD.coloredbox {
+	BORDER-RIGHT: #ffffff 0px solid; BORDER-TOP: #ffffff 0px solid; BORDER-LEFT: #ffffff 1px solid; BORDER-BOTTOM: #ffffff 0px solid; BACKGROUND-COLOR: #99ccff
+}
+.recipetitle {
+	FONT-SIZE: 16px; COLOR: #000000; FONT-FAMILY: Verdana, Arial, Helvetica, sans-serif
+}
+.rlist {
+	PADDING-LEFT: 1em; MARGIN-LEFT: 5px
+}
+.rlist LI {
+	LINE-HEIGHT: 12px
+}

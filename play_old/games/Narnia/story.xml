@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<content>
+<strings>
+<!-- currently unused since preloader stings are hardcoded for english release -->
+<!--	<loading>LOADING</loading>
+	<engine>ENGINE</engine>
+	<book>STORY</book>
+	<images>IMAGES</images> -->
+	<introHelp>
+		<header>The Adventure of Narnia</header>
+		<copy>Your adventure to Narnia is about to begin. Choose wisely and you will make it to the Stone Table and meet Aslan the Great. Choose poorly and who knows how your adventure will end. There are hidden treasures along the way, good luck finding them.</copy>
+		<button>PLAY</button>
+	</introHelp>
+	<vmkHelp>
+		<header>What is VMK?</header>
+		<copy>Disney's Virtual Magic Kingdom (VMK) is an online multi-player game that lets you experience the awesome magic of Disney Theme Parks from your own home. You can create your own character and check out amazing lands, play action-packed games and even decorate your own personal room with cool virtual stuff. It's totally FREE, so log on to vmk.com to unleash the magic!</copy>
+		<button>BACK</button>
+	</vmkHelp>
+	<help>HELP</help>
+	<gameOver>GAME OVER</gameOver>
+	<playAgain>PLAY AGAIN</playAgain>
+	<vmkText>CLICK TO GET YOUR VMK CODE</vmkText>
+	<vmkPauseStatusText>GENERATING CODE</vmkPauseStatusText>
+	<vmkErrorStatusText>CODE FAILURE!</vmkErrorStatusText>
+	<vmkHeader>VMK PRIZE CODE</vmkHeader>
+	<vmkHelp>Write down this code, go to VMK and enter the code to get your reward!</vmkHelp>
+	<bonusScreen>
+		<header>BONUS VMK REWARD!</header>
+		<copy>Congratulations, you have received an exclusive VMK Bonus reward.</copy>
+		<button>CONTINUE</button>
+	</bonusScreen>
+</strings>
+<story>
+<!-- the id's of screens must be unique and optimally since flash will stick each screen it into an element of an array. -->
+<!-- for testing purposes a VMK prize can be added to screens by adding an XML node within the screen node like this:
+
+		<vkmAward code="codeName" />
+		valid code values are lampost67, map52, aslan74, throne63, shield29, wardrobe16 [the wrdrobe is the bonus award given to 1 in 5000 players]
+		the only way to override and disable the hardcoded awards that are assigned within flash is to set teh value to null like:
+		<vkmAward code="" />
+ -->
+	<screen flowChartName="1A" id="1" templateID="1">
+		<copy>To begin your adventure, simply tell us, would you like to play hide and seek?</copy>
+		<answer resultScreen="2">Yes</answer>
+		<answer resultScreen="3">No</answer>
+	</screen>
+	<screen flowChartName="2A" id="2" templateID="1">
+		<header>Yes:</header>
+		<copy>Peter has started counting! 1-2-3-4-5... where do you want to hide?</copy>
+		<answer resultScreen="4">The study</answer>
+		<answer resultScreen="5">The wardrobe in the spare room</answer>
+	</screen>
+	<screen flowChartName="2B" id="3" templateID="3">
+		<header>No:</header>
+		<copy>Well that's not very sporting of you, is it?</copy>
+	</screen>
+	<screen flowChartName="3A" id="4" templateID="3">
+		<header>The study:</header>
+		<copy>Oh no! The professor is in there and he doesn't like to be disturbed! Mrs. Macready decides to punish you by taking you back to the kitchen and making you wash a stack of dishes as high as Edmund. Better luck next time!</copy>
+	</screen>
+	<screen flowChartName="3B" id="5" templateID="1">
+		<header>Wardrobe:</header>
+		<copy>In the wardrobe, you hide among a lot of fur coats. What do you want to do next?</copy>
+		<answer resultScreen="6">Get out. I'm claustrophobic</answer>
+		<answer resultScreen="7">Move farther inside</answer>
+	</screen>
+	<screen flowChartName="4A" id="6" templateID="3">
+		<header>Get out:</header>
+		<copy>Just as you stumble out of the wardrobe gasping for air, Peter opens the door and catches you! Now you're it! You spend the rest of the evening trying to find your siblings and forget all about the spare room.</copy>
+	</screen>
+	<screen flowChartName="4B" id="7" templateID="1">
+		<header>Move Farther Inside:</header>
+		<copy>As you move back into the wardrobe you trip and fall. When you get up, you find yourself standing among some pine trees in the snow.  Do you:</copy>
+		<answer resultScreen="8">Run screaming back to your family</answer>
+		<answer resultScreen="9">Walk out into the snow</answer>
+	</screen>
+	<screen flowChartName="5A" id="8" templateID="3">
+		<header>Run screaming:</header>
+		<copy>We can't believe you actually did that! Well now you're in trouble!  Miss Macready heard your screams and, worried that you'd disturbed the professor, sent you to your room for the remainder of the game.  Better luck next time!</copy>
+	</screen>
+	<screen flowChartName="5B" id="9" templateID="1">
+		<header>Walk out into the snow:</header>
+		<copy>As you walk out into the snow you see a lamppost. The path seems to run to the left and right. Which way do you want to go?</copy>
+		<answer resultScreen="10">Left</answer>
+		<answer resultScreen="11">Right</answer>
+	</screen>
+	<screen flowChartName="6A/7A" id="10" templateID="1">
+		<header>Left:</header>
+		<copy>As you walk along you hear a sound. Turning, you see a carriage bearing down on you. You fall in the snow as you try to get away and the carriage stops. Do you:</copy>
+		<answer resultScreen="13">Stay to see who's in the carriage</answer>
+		<answer resultScreen="14">Run screaming back</answer>
+	</screen>
+	<screen flowChartName="6B/7B" id="11" templateID="1">
+		<header>Right:</header>
+		<copy>As you walk along you hear a sound. You see a creature called a faun who is a man  from the waist up but has the hooves and legs of a goat. You are very scared as you've never seen anything like him before. Do you:</copy>
+		<answer resultScreen="14">Run screaming</answer>
+		<answer resultScreen="12">Shake hands with the faun</answer>
+	</screen>
+	<screen flowChartName="8A" id="12" templateID="1">
+		<header>Shake Hands:</header>
+		<copy>You introduce yourself and discover the faun's name is Mr. Tumnus. He invites you back to his house for tea.  Do you:</copy>
+		<answer resultScreen="18">Accept the invitation</answer>
+		<answer resultScreen="15">Decline - you just had lunch</answer>
+	</screen>
+	<screen flowChartName="9A" id="13" templateID="1">
+		<header>Stay:</header>
+		<copy>The carriage comes to a halt and you see the White Witch. She invites you into her carriage and offers you something to eat.  You ask her for:</copy>
+		<answer resultScreen="16">Turkish Delight</answer>
+		<answer resultScreen="17">Nothing, I have allergies</answer>
+	</screen>
+	<screen flowChartName="9B" id="14" templateID="3">
+		<header>Run:</header>
+		<copy>As you run back through the forest, you thrash through the branches, the coats, and land with a thud on the spare room floor.  You open the wardrobe again but all you see are coats. As you close the door to the wardrobe you can't help but wonder if it was all a dream.</copy>
+	</screen>
+	<screen flowChartName="9C" id="15" templateID="3">
+		<header>Decline:</header>
+		<copy>Before you know it, Mr. Tumnus  has grabbed you from behind and hauled you off to the White Witch's castle. Little did you know but the White Witch has banned humans from the world of Narnia. As you stare up into the White Witch's eyes your stomach begins to grumble. As she turns you to stone you begin to think that a cup of tea didn't sound so bad after all.</copy>
+	</screen>
+	<screen flowChartName="10A" id="16" templateID="1">
+		<header>Turkish Delight:</header>
+		<copy>Magically, the most beautiful container appears before you containing the most delicious Turkish Delight you have ever tasted. When you ask for more, the White Witch tells you that she will have roomfuls awaiting you if only you will bring your brothers and sisters to her castle. And then she will crown you king. Do you:</copy>
+		<answer resultScreen="19">Agree to bring them to her</answer>
+		<answer resultScreen="20">Decline - you don't look good in a crown anyway</answer>
+	</screen>
+	<screen flowChartName="10B" id="17" templateID="3">
+		<header>Nothing:</header>
+		<copy>Great, now you've done it! You've angered the White Witch!  The last thing you see is her icicle-like wand as she raises it up and turns you into stone.  You can only hope that someday someone will break the spell that will return you to life.  Your last thoughts: I should have had some Turkish Delight!</copy>
+	</screen>
+	<screen flowChartName="10C" id="18" templateID="1">
+		<header>Accept:</header>
+		<copy>After tea and a lullaby, you suddenly fall asleep. You awaken to darkness and a very distraught Mr. Tumnus, who confesses he was planning to kidnap you.  He tells you of the White Witch and her hold over Narnia.  Do you:</copy>
+		<answer resultScreen="21">Decide to help and return with your brothers and sisters</answer>
+		<answer resultScreen="22">Decide to go home and never return. Narnia  will have to manage without me!</answer>
+	</screen>
+	<screen flowChartName="11A" id="19" templateID="1">
+		<header>Agree:</header>
+		<copy>The White Witch smiles at you and you quickly head back the way you came, through the wardrobe.  Several days pass then, quite by accident, you find yourself with your brothers and sisters back through the wardrobe and into Narnia.  Do you:</copy>
+		<answer resultScreen="23">Tell them of your wicked plans</answer>
+		<answer resultScreen="24">Pretend you know nothing</answer>
+	</screen>
+	<screen flowChartName="11B" id="20" templateID="3">
+		<header>Decline:</header>
+		<copy>Ok, so that wasn't probably the right thing to tell the White Witch. Yeah, we haven't seen her quite that angry in, oh, about 100 years. Your only choice left is to cower in fear as she raises her wand and turns you to stone.</copy>
+	</screen>
+	<screen flowChartName="11C" id="21" templateID="1">
+		<header>Decide to help:</header>
+		<copy>Your brothers and sisters don't believe your story, but a few days later, and quite by accident, all of you enter the wardrobe and find yourselves in the world of Narnia!  You immediately decide to go find Mr. Tumnus but discover his house completely ransacked and Mr. Tumnus missing.  Suddenly a beaver appears and tells you that Mr. Tumnus  has been captured by the White Witch's Secret Wolf Police and invites you back to his house where it is safe. Do you:</copy>
+		<answer resultScreen="25">Go with the beaver</answer>
+		<answer resultScreen="26">Stay - I'm not having anything to do with a talking beaver!</answer>
+	</screen>
+	<screen flowChartName="11D" id="22" templateID="3">
+		<header>Decide to go home:</header>
+		<copy>Now you will never know how you could have helped Narnia defeat the White Witch.</copy>
+	</screen>
+	<screen flowChartName="12A" id="23" templateID="2">
+		<header>Tell Them:</header>
+		<copy>Congratulations! You have repented and Aslan is proud. You advance straight to the Stone Table where you meet Aslan and join the fight to defeat the White Witch.</copy>
+	</screen>
+	<screen flowChartName="12B" id="24" templateID="1">
+		<header>Pretend:</header>
+		<copy>You decide to go Mr. Tumnus' house but discover it ransacked and Mr. Tumnus  missing. A talking beaver greets you and takes you back to his house where you meet Mrs. Beaver. They are very excited to have you there, and tell you all about the prophecy and Aslan the Great. You try to listen but find yourself  torn between guilt for not saying anything about the White Witch and dreaming of rooms of Turkish Delight. Do you:</copy>
+		<answer resultScreen="27">Escape to go to the White Witch's castle</answer>
+		<answer resultScreen="28">Confess to your siblings</answer>
+	</screen>
+	<screen flowChartName="12C" id="25" templateID="1">
+		<header>Go with the beaver:</header>
+		<copy>Beaver takes you back to his house where you meet Mrs. Beaver. They are very excited to have you there and tell you all about the prophecy and Aslan the Great.  Sometime during the conversation Edmund disappears. Do you:</copy>
+		<answer resultScreen="29">Go look for Edmund</answer>
+		<answer resultScreen="30">Go look for Aslan</answer>
+	</screen>
+	<screen flowChartName="12D" id="26" templateID="3">
+		<header>Stay:</header>
+		<copy>As you stand in the clearing outside the ruins of Mr. Tumnus' house, the forest becomes very quiet. Then suddenly, out of nowhere, the White Witch's Secret Wolf Police are upon you. You try to fight them off but they are far too strong for you, and within moments you have been captured and taken to the White Witch's castle where you will remain her prisoner for all eternity.  As you shiver among the walls of ice, you decide that the next time a beaver talks to you, you might actually listen!</copy>
+	</screen>
+	<screen flowChartName="13A" id="27" templateID="1">
+		<header>Escape:</header>
+		<copy>As you approach the White Witch's castle, you can't believe your eyes. Everywhere you look are creatures of every kind turned into stone. The Witch's Wolf Captain springs out of nowhere and escorts you to the White Witch. The White Witch is furious at you for coming alone and demands to know where your brothers and sisters are. Do you:</copy>
+		<answer resultScreen="31">Tell her where they are</answer>
+		<answer resultScreen="32">Ask for some Turkish Delight</answer>
+	</screen>
+	<screen flowChartName="13B" id="28" templateID="2">
+		<header>Confess:</header>
+		<copy>Congratulations! You have repented and Aslan is proud. You advance straight to the Stone Table to meet Aslan and join the fight to defeat the Witch.</copy>
+	</screen>
+	<screen flowChartName="13C" id="29" templateID="1">
+		<header>For Edmund:</header>
+		<copy>You follow Edmund's tracks in the snow and watch as they lead to the Witch's castle. You try to call out to Edmund but Mr. Beaver silences you warning it would alert the Secret Wolf Police.  Saddened, you turn and follow the Beavers to begin your journey to find Aslan. However, the Witch and her Secret Wolf Police are not far behind. Suddenly out of nowhere you see a sleigh approaching at high speed. Do you:</copy>
+		<answer resultScreen="33">Run for cover</answer>
+		<answer resultScreen="33">Wait to see who it is</answer>
+	</screen>
+	<screen flowChartName="13D" id="30" templateID="1">
+		<header>For Aslan:</header>
+		<copy>Keeping to secret paths through the forest, you begin your journey to find Aslan, ever wary that the Secret Wolf Police and the White Witch are not far behind. Suddenly you see a sleigh approaching at high speed. Do you:</copy>
+		<answer resultScreen="33">Run for cover</answer>
+		<answer resultScreen="33">Wait to see who it is</answer>
+	</screen>
+	<screen flowChartName="14A" id="31" templateID="2">
+		<header>Tell her:</header>
+		<copy>Furious, the White Witch vows that the children will never see Aslan! Summoning her carriage and taking you prisoner, she demands that the Wolf Captain go and find your brothers and sisters and bring them to her.  You can only sit miserably by as you begin the journey. However, little do you know help is on the way.  Lucy confides to Aslan  that you have been captured by the White Witch and Aslan  sends his people to find you.  Late at night, Aslan's people steal into the White Witch's camp and rescue you. You are reunited with your family and meet Aslan the Great.  It has been a wild journey but now you are ready to take part in the great battle and defeat the White Witch.</copy>
+	</screen>
+	<screen flowChartName="14B" id="32" templateID="2">
+		<header>Ask:</header>
+		<copy>Furious at your audacity, the White Witch throws you into the dungeon where you ultimately confess that your brothers and sisters are on their way to meet Aslan. Outraged, the White Witch summons up her Wolf Captain and tells him to find and capture the children.  Taking you as her prisioner, she follows behind in her sleigh.  However, little do you know help is on the way.  Lucy confides to Aslan that you have been captured by the White Witch and Aslan sends his people to find you.  Late at night, Aslan's  people steal into the White Witch's camp and rescue you. You are reunited with your family and meet Aslan the Great.  It has been a wild journey but now you are ready to take part in the great battle and defeat the White Witch.</copy>
+	</screen>
+	<screen flowChartName="14C" id="33" templateID="1">
+		<header>Run &amp; Wait:</header>
+		<copy>Surprise, surprise! It's not the White Witch after all but Father Christmas! He gets out of his sleigh and gives each of you a very special gift that you will need for your adventure. He gives Susan a bow, Peter a sword and shield, and Lucy a vial of cordial made from magical fireflowers and instructs her that she only needs a few drops of the cordial to cure the wounded. And to you, he gives the very simple choice to</copy>
+		<answer resultScreen="34">Continue on the adventure</answer>
+	</screen>
+	<screen flowChartName="15A" id="34" templateID="2">
+		<copy>As you get closer and closer to the Stone Table, the snow begins to melt and soon there isn't any snow at all. At last you reach the Stone Table and come face to face with Aslan the Great!  Lucy tells Aslan  that Edmund has been captured by the White Witch and Aslan  promises to send his people to rescue him. True to his word, Edmund is rescued and you are all reunited. It has been a wild and wondrous journey but now you are ready to take part in the great battle to defeat the White Witch.</copy>
+	</screen>
+</story>
+</content>
